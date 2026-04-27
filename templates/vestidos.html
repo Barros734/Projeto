@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+
+{% block title %}Vestidos{% endblock %}
+
+{% block content %}
+<div class="container">
+    <h1 class="mb-4 text-center">Vestidos</h1>
+    <div class="row g-4">
+        {% for produto in produtos %}
+        <div class="col-12 col-sm-6 col-lg-4">
+            <div class="card h-100 shadow-sm">
+                <img src="{{ produto.imagem or 'https://via.placeholder.com/400x500' }}" class="card-img-top" alt="{{ produto.nome }}">
+                <div class="card-body">
+                    <h5 class="card-title">{{ produto.nome }}</h5>
+                    <p class="card-text">{{ produto.descricao }}</p>
+                    <p class="fw-bold">R$ {{ "%.2f"|format(produto.preco) }}</p>
+                </div>
+            </div>
+        </div>
+        {% endfor %}
+    </div>
+</div>
+{% endblock %}

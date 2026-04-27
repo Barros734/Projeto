@@ -1,0 +1,137 @@
+{% extends "base.html" %}
+
+{% block title %}Grace Modas | Início{% endblock %}
+
+{% block content %}
+
+<section class="hero-section">
+    <div class="hero-overlay">
+        <div class="container">
+            <div class="row align-items-center min-vh-100">
+                <div class="col-lg-6">
+                    <span class="hero-tag">Nova Coleção</span>
+                    <h1 class="hero-title">Moda evangélica elegante para mulheres de valor</h1>
+                    <p class="hero-text">
+                        Vestidos, saias e conjuntos com estilo, sofisticação e modéstia para o seu dia a dia e ocasiões especiais.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <a href="{{ url_for('vestidos') }}" class="btn btn-main">Ver vestidos</a>
+                        <a href="{{ url_for('cadastro') }}" class="btn btn-outline-main">Criar conta</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="categories-section">
+    <div class="container">
+        <div class="section-title text-center">
+            <span class="subtitle">Categorias</span>
+            <h2>Escolha seu estilo</h2>
+            <p>Peças selecionadas para unir beleza, conforto e elegância.</p>
+        </div>
+
+        <div class="row g-4 mt-2">
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="category-card">
+                    <img src="{{ url_for('static', filename='img/produtos/vestido1.jpg') }}" alt="Vestidos">
+                    <div class="category-content">
+                        <h4>Vestidos</h4>
+                        <p>Modelos elegantes para diferentes momentos.</p>
+                        <a href="{{ url_for('vestidos') }}">Ver mais</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="category-card">
+                    <img src="{{ url_for('static', filename='img/produtos/saia1.jpg') }}" alt="Saias">
+                    <div class="category-content">
+                        <h4>Saias</h4>
+                        <p>Delicadeza e estilo com caimento perfeito.</p>
+                        <a href="{{ url_for('saias') }}">Ver mais</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="category-card">
+                    <img src="{{ url_for('static', filename='img/produtos/conjunto1.jpg') }}" alt="Conjuntos">
+                    <div class="category-content">
+                        <h4>Conjuntos</h4>
+                        <p>Combinações sofisticadas e modernas.</p>
+                        <a href="{{ url_for('conjuntos') }}">Ver mais</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="products-section">
+    <div class="container">
+        <div class="section-title text-center">
+            <span class="subtitle">Destaques</span>
+            <h2>Produtos em destaque</h2>
+            <p>Veja algumas peças que estão fazendo sucesso.</p>
+        </div>
+
+        <div class="row g-4 mt-2">
+            <div class="col-12 col-sm-6 col-lg-4">
+                <div class="product-card">
+                    <img src="{{ url_for('static', filename='img/produtos/vestido1.jpg') }}" alt="Vestido longo">
+                    <div class="product-info">
+                        <h5>Vestido Longo Floral</h5>
+                        <p>Modelo delicado e elegante.</p>
+                        <div class="product-bottom">
+                            <span class="price">R$ 189,90</span>
+                            <a href="{{ url_for('vestidos') }}" class="btn btn-card">Comprar</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-sm-6 col-lg-4">
+                <div class="product-card">
+                    <img src="{{ url_for('static', filename='img/produtos/saia1.jpg') }}" alt="Saia midi">
+                    <div class="product-info">
+                        <h5>Saia Midi Rose</h5>
+                        <p>Leve, discreta e sofisticada.</p>
+                        <div class="product-bottom">
+                            <span class="price">R$ 129,90</span>
+                            <a href="{{ url_for('saias') }}" class="btn btn-card">Comprar</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-sm-6 col-lg-4">
+                <div class="product-card">
+                    <img src="{{ url_for('static', filename='img/produtos/conjunto1.jpg') }}" alt="Conjunto elegante">
+                    <div class="product-info">
+                        <h5>Conjunto Social Bege</h5>
+                        <p>Charme e elegância para ocasiões especiais.</p>
+                        <div class="product-bottom">
+                            <span class="price">R$ 229,90</span>
+                            <a href="{{ url_for('conjuntos') }}" class="btn btn-card">Comprar</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="cta-section">
+    <div class="container">
+        <div class="cta-box text-center">
+            <h2>Cadastre-se para receber novidades</h2>
+            <p>Fique por dentro das novas coleções, promoções e peças exclusivas.</p>
+            <a href="{{ url_for('cadastro') }}" class="btn btn-main">Quero me cadastrar</a>
+        </div>
+    </div>
+</section>
+
+{% endblock %}
